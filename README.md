@@ -5,7 +5,7 @@
 
 I build interactive and responsive websites with HTML, CSS, and JavaScript.
 
- Currently learning more about JavaScript and modern frontend development  
+ Currently exploring more about JavaScript and frontend development  
  Building projects to improve my skills  
  Interested in web design and user experiences  
  Always learning and building
@@ -21,7 +21,7 @@ live demo
 https://faynessa427.github.io/QuizWithFaynessa/
 
 
- AwaScents  
+ Awascents  
 A responsive perfume store website built with HTML, CSS, and JavaScript.
 
 live demo 
