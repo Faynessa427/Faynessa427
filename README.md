@@ -3,9 +3,9 @@
 
 ### Frontend Developer
 
-I build interactive and responsive websites with HTML, CSS, and JavaScript.
+I build interactive and responsive websites with HTML, CSS, JavaScript, and React.
 
- Currently exploring more about JavaScript and frontend development  
+ Currently exploring more about frontend development  
  Building projects to improve my skills  
  Interested in web design and user experiences  
  Always learning and building
@@ -59,4 +59,4 @@ https://faynessa427.github.io/Becomebookish/
 - GitHub: @faynessa427
 
 
- THANK YOU FOR STOPPING BY!
+ THANK YOU FOR STOPPING BY!💜🩷
